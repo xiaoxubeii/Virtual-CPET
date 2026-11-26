@@ -2,7 +2,7 @@
 
 This package accompanies the CMPB manuscript “A framework for generating cardiopulmonary exercise test curves across devices and exercise protocols using unpaired examinations”. It includes the 48 frozen fit configurations and a synthetic-data workflow.
 
-The release is distributed under the [MIT License](LICENSE). Use the [citation metadata](CITATION.cff) to cite version 1.0.0.
+The release is distributed under the [MIT License](LICENSE). Cite version 1.0.0 using its [Zenodo DOI](https://doi.org/10.5281/zenodo.24563690). See [CITATION.cff](CITATION.cff) for citation metadata.
 
 This archive implements the paper's native preprocessing of frozen HDF5 derivatives, training, checkpoint selection, Direct/ODE inference, source-complete forward evaluation, source-return cycles, observed reference self-reconstruction, numerical audits, endpoints, preservation diagnostics, and CSV reporting. It includes 48 frozen fit configurations and the source provenance for the implementation.
 
