@@ -1,0 +1,25 @@
+{
+  "title": "Virtual CPET: reproducibility code for cross-device and cross-protocol exercise test curve generation",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Virtual CPET reproducibility code accompanying the CMPB manuscript A framework for generating cardiopulmonary exercise test curves across devices and exercise protocols using unpaired examinations. This version includes 48 frozen fit configurations, the Direct and ODE synthetic-data example, and scripts to verify aggregate results. Access to clinical data and fitted model weights is controlled separately.",
+  "creators": [
+    {
+      "name": "Xu, Bei"
+    }
+  ],
+  "keywords": [
+    "cardiopulmonary exercise testing",
+    "physiological signal generation",
+    "reproducibility",
+    "unbalanced optimal transport"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/xiaoxubeii/Virtual-CPET",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "license": "mit"
+}
