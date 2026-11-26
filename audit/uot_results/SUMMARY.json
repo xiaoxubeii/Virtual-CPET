@@ -1,0 +1,36 @@
+{
+  "plans": 289,
+  "aggregate_rows": 2312,
+  "local_bit_exact_plans": 170,
+  "remote_historical_selection_plans": 119,
+  "maximum_endpoint_total_variation": 7.060763891786337e-06,
+  "maximum_endpoint_probability_difference": 6.854534149169922e-06,
+  "top16_accepted_refresh_mean_range": [
+    0.3662039002021609,
+    0.9891947803870783
+  ],
+  "top4_accepted_refresh_mean_range": [
+    0.11418417771200391,
+    0.8161226453521309
+  ],
+  "descriptor_top4_refresh_mean_ranges": {
+    "VO2": [
+      0.015002634918882958,
+      0.12774299890253166
+    ],
+    "VCO2": [
+      0.014495676076699798,
+      0.12240447644930055
+    ],
+    "VE": [
+      0.01655944088303606,
+      0.1686683253300952
+    ]
+  },
+  "source_selection_rule": "Execution ownership only: all local reports from original-runtime audit; all remote reports from recorded-iteration, historical-index audit. No selection by validation outcome.",
+  "retention_denominator": "Recomputed original dense row mass before either truncation; original saved endpoint indices/order used.",
+  "ranges": "Ranges of refresh-level accepted-row means, not pooled examination quantiles or seed uncertainty.",
+  "new_training": false,
+  "independent_convergence_validation": false,
+  "coverage_controlled_training_ablation": false
+}

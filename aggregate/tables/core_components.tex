@@ -1,0 +1,15 @@
+\begin{tabular}{llrrrr}
+Model & Configuration & Gas anchor MAE & VO2 anchor MAE & VO2peak difference & MMD2 \\
+\hline
+DIRECT & Complete & $0.1991\pm0.0119$ & $75.6\pm3.6$ & $130.0\pm0.4$ & $0.0718\pm0.0054$\\
+DIRECT & Euclidean cost & $0.2356\pm0.0165$ & $89.1\pm5.5$ & $138.1\pm4.2$ & $0.0825\pm0.0153$\\
+DIRECT & Query-only & $0.2374\pm0.0028$ & $88.0\pm1.8$ & $150.6\pm4.3$ & $0.0708\pm0.0021$\\
+DIRECT & Uniform replay & $0.2195\pm0.0121$ & $83.3\pm5.0$ & $140.2\pm5.8$ & $0.0775\pm0.0052$\\
+DIRECT & No anchor & $0.2152\pm0.0131$ & $83.6\pm7.0$ & $132.8\pm3.2$ & $0.0653\pm0.0180$\\
+ODE & Complete & $0.2165\pm0.0055$ & $84.5\pm4.7$ & $111.6\pm5.5$ & $0.0506\pm0.0015$\\
+ODE & Euclidean cost & $0.2583\pm0.0183$ & $96.5\pm6.2$ & $138.3\pm8.9$ & $0.0878\pm0.0253$\\
+ODE & Query-only & $0.2590\pm0.0017$ & $97.6\pm1.4$ & $158.1\pm6.5$ & $0.0561\pm0.0075$\\
+ODE & Uniform replay & $0.2244\pm0.0083$ & $85.4\pm5.2$ & $114.0\pm5.1$ & $0.0739\pm0.0055$\\
+ODE & No anchor & $0.2466\pm0.0126$ & $95.2\pm6.9$ & $142.4\pm6.8$ & $0.0536\pm0.0109$\\
+-- & Anchor-only & 0 & 0 & 0 & 0.0839\\
+\end{tabular}

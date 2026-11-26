@@ -1,0 +1,9 @@
+# Historical-selection replay
+
+The initial free-running re-solve is retained under original_runtime_full/. It reproduced all 170 plans originally trained on the local runtime exactly. Across the full 289 plans, 266 met the declared diagnostic checks. The remaining discrepancies occurred in runs executed on different original runtimes/GPUs. They include stopping one iteration earlier/later and choosing a different tied endpoint at the top16 cutoff.
+
+For the requested audit of the actual retained supervision, a new top-k selection asks the wrong question when boundary weights tie. Historical-selection replay therefore uses the original saved endpoint indices and order, and runs exactly the original recorded number of Sinkhorn updates. Neither is newly estimated from outcomes. The original source/reference order, candidate graph, normalization, pre-refresh EMA and solver equations remain bound. The native new-top-k discrepancy is still reported separately.
+
+No agreement tolerance is widened. Admission masks and candidate graphs remain exact checks. Reconstructed normalized weights on the original retained endpoints must meet the same maximum endpoint-difference and row-total-variation limit of 0.001. Row mass and effective-neighbor checks remain unchanged. Replaying the recorded update count is a reconstruction condition, not an independent demonstration that a different runtime would trigger the original stopping criterion. Diagnostics are still post-hoc dense-plan reconstructions, not previously saved dense arrays or coverage-controlled training evidence.
+
+The implementation before this correction is preserved in the release_v4.zip source archive and in its audit/replay_uot_diagnostics.py. Initial failure records are not overwritten. The updated historical-selection audit uses a separate output directory and binds its own script hash.

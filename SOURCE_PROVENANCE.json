@@ -1,0 +1,858 @@
+{
+  "src/virtual_standard_cpet/prepare_nine_channel_paper.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/prepare_nine_channel_paper.py",
+    "sha256": "92ddba2896aa9da08dce4625bdcaae7e90f2eca4ca2c1accf6676c2b2a86a48e"
+  },
+  "src/virtual_standard_cpet/run_dynamic_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_dynamic_suite.py",
+    "sha256": "9b50a4d989c9e27c0ad83d551be0e07346b3eca4fcdd7e127c16b3d900096b1e"
+  },
+  "src/virtual_standard_cpet/model.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/model.py",
+    "sha256": "1b30e63ffb1c8a7407b4234a8e9072af22a7981cfd1c73ccfbd66c1e95fc2cc9"
+  },
+  "src/virtual_standard_cpet/preflight_dynamic.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/preflight_dynamic.py",
+    "sha256": "44e74eab231235b4b38b0362a26670753a6ececc0f73394c50dddb76cdc883bd"
+  },
+  "src/virtual_standard_cpet/fixed_training.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/fixed_training.py",
+    "sha256": "ecdf4d08960e3829048f9d74322abe43d3e3b826936791db1d42cbc9020b2203"
+  },
+  "src/virtual_standard_cpet/patent.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/patent.py",
+    "sha256": "3297f7a2bf99d698d22a3ff0023f0b3821552cf18698fca8b5ed87d366b113e7"
+  },
+  "src/virtual_standard_cpet/verify_temporal_baseline_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/verify_temporal_baseline_suite.py",
+    "sha256": "830682fbcd89a95e5e8aec1c4bea07df81d9c13dd2eed3a240aa41ecaa14d354"
+  },
+  "src/virtual_standard_cpet/train.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/query_only_checkpoint_code/virtual_standard_cpet/train.py",
+    "sha256": "0c47d7dad2e09f91910802a2e7271ebba41e911de8f8d0ef1e630e2ad215619a"
+  },
+  "src/virtual_standard_cpet/channels.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/channels.py",
+    "sha256": "6975a8150b3ec7c02804943e61ce6088d1623904f30e0afe702b728c8e044b04"
+  },
+  "src/virtual_standard_cpet/transport_replay.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/transport_replay.py",
+    "sha256": "454c3deca42a9336ceb4d50f122e6c56329c5ae09a388a658df0924dda610a7c"
+  },
+  "src/virtual_standard_cpet/independent_smoke.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/independent_smoke.py",
+    "sha256": "0006e8416fe9b0f12b8ad31de19eac6a722d908d262d0bb068042073d24ec833"
+  },
+  "src/virtual_standard_cpet/independent_evaluation.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/independent_evaluation.py",
+    "sha256": "05df02db7026e35d1f17a2a84b2da3781bd0b6f1024573921cc09369c0079b3b"
+  },
+  "src/virtual_standard_cpet/__init__.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/__init__.py",
+    "sha256": "246b93933fb09193a8c1d1ef660ed9eb37f3e0468860a397e2d1a12fb1f52e45"
+  },
+  "src/virtual_standard_cpet/fixed_acceptance.py": {
+    "source": "src/virtual_standard_cpet/fixed_acceptance.py",
+    "sha256": "fb5a21c1ad8402955712349c8fb9bd8362d7923a437001df294f8b40012a4b2e"
+  },
+  "src/virtual_standard_cpet/summarize_factorial.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/summarize_factorial.py",
+    "sha256": "5224f46cc72f9b396bdff2abb3aa47f332c4d20cfacbee8d0443b8611c7568f4"
+  },
+  "src/virtual_standard_cpet/run_load_response_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_load_response_suite.py",
+    "sha256": "be476052139676b4693d37375760c0c55761117442fa6ceb6f34dffa27cb7484"
+  },
+  "src/virtual_standard_cpet/dynamic_transport.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/dynamic_transport.py",
+    "sha256": "1f2a7f7c4b9db590440d93ca05e7be58602fc8a301ae70fdc55e2898b32f7e01"
+  },
+  "src/virtual_standard_cpet/run_uot_anchor_ablation.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_uot_anchor_ablation.py",
+    "sha256": "34c1dbd12c3ff666fc9a4b4cc0a0d24ded8b3791343c365f102766694ee092d3"
+  },
+  "src/virtual_standard_cpet/observed_windows.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/observed_windows.py",
+    "sha256": "26da775df8dce2ff706b5b66ef85f2039fdb9e6e585e7c14cb4247f0621939af"
+  },
+  "src/virtual_standard_cpet/utils.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/utils.py",
+    "sha256": "f2a70f24c4c99a3614c316ade21b854c376ba23ec960d8528b4566f7366e7c06"
+  },
+  "src/virtual_standard_cpet/plot_curve_comparison.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/plot_curve_comparison.py",
+    "sha256": "23d1326f4486e704b7ce866873620575b5d16b51894276a9f1b1967ad6ea7f61"
+  },
+  "src/virtual_standard_cpet/losses.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/losses.py",
+    "sha256": "81e3ef39831088c39885181c126933488fad07fa3ca3292ff5102eb1c37748d3"
+  },
+  "src/virtual_standard_cpet/verify_run.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/verify_run.py",
+    "sha256": "6e8deea822e16c0daffea162b9ebe4c43952d76befddef090c7b1d6c4668dff9"
+  },
+  "src/virtual_standard_cpet/evaluate_internal_quick.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/evaluate_internal_quick.py",
+    "sha256": "174c55f3c6b1a8982d24ee21688d302482660348b22b3a27abe4602ed145e397"
+  },
+  "src/virtual_standard_cpet/summarize_stability.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/summarize_stability.py",
+    "sha256": "f757febad8e9edbd1b1b89f4d1c652ed359196542c9a62fe6bc5b18b73dc3037"
+  },
+  "src/virtual_standard_cpet/run_ode_ablation_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_ode_ablation_suite.py",
+    "sha256": "003b11f9f5d907a92040e6da94b4d7475bac8a5beb5d0394981cbbfdecd1d1ed"
+  },
+  "src/virtual_standard_cpet/evaluate_load_response_transitions.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/evaluate_load_response_transitions.py",
+    "sha256": "38f63f8c3d1ed48818c849e8140fa7bacc47ecba3ca7b501563a7f1336b2a573"
+  },
+  "src/virtual_standard_cpet/validate_ode_training.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/validate_ode_training.py",
+    "sha256": "9ef01e80cd2d19d9546431211c6dcc22c280e24bb03dd36a1cb5aab7884bc15c"
+  },
+  "src/virtual_standard_cpet/summarize_dynamic_core.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/summarize_dynamic_core.py",
+    "sha256": "c3f1ef7c28e8e31f08b251e2d0b533c1dbc23ee6a29fa8dc250c124bc573b055"
+  },
+  "src/virtual_standard_cpet/independent_generator.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/independent_generator.py",
+    "sha256": "66de06d93748af013fc7f4fed882e13a14695c7aafc59cdf36406f9ee51c5030"
+  },
+  "src/virtual_standard_cpet/summarize_dynamic.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/summarize_dynamic.py",
+    "sha256": "5e70a5137b721e0f3241091ee99399e63b1ab0a6a9f6316ee8e1ba7340b64d14"
+  },
+  "src/virtual_standard_cpet/fixed_study.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/fixed_study.py",
+    "sha256": "b04cf144c9a63b843982b93d8aabb79439476749b91f6f6604dfd2579d907c16"
+  },
+  "src/virtual_standard_cpet/objectives.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/objectives.py",
+    "sha256": "797addde1425c4c5e78a08444ee07451402c9e392440167eccdef52de63f14b4"
+  },
+  "src/virtual_standard_cpet/evaluate.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/evaluate.py",
+    "sha256": "bb4663c6558c9f4d4909a55c1d8420fccaeda21577248538ef7b4803f3a95d5f"
+  },
+  "src/virtual_standard_cpet/summarize_paper_factorial.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/summarize_paper_factorial.py",
+    "sha256": "95279dae88eb9cdad9296f328057adababa4499f87394635a724692f45a29219"
+  },
+  "src/virtual_standard_cpet/freeze_fixed_study.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/freeze_fixed_study.py",
+    "sha256": "73473da7f296c0b8b22aff8d8e29640bef875995b2d48df72674c549417e0e14"
+  },
+  "src/virtual_standard_cpet/patent_cli.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/patent_cli.py",
+    "sha256": "ec047e6ff73a5216c7203d1efed6cb4c48c841a3031b73e87cc802f9bebd24e5"
+  },
+  "src/virtual_standard_cpet/build_channel_extension.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/build_channel_extension.py",
+    "sha256": "3766756951d1b09a20e12763761c24397ec2b579c3d38d6b0ea03bb28337fb28"
+  },
+  "src/virtual_standard_cpet/evaluate_dynamic.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/evaluate_dynamic.py",
+    "sha256": "0565c23962fb9b6401bd066c058ded6a6f33a5dfb420ec9effa6b958f04496fb"
+  },
+  "src/virtual_standard_cpet/retest.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/retest.py",
+    "sha256": "748f59954f2b22a8f699be72d475536a71be25979d80ef76a2191eb631a6fdc0"
+  },
+  "src/virtual_standard_cpet/config.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/config.py",
+    "sha256": "e1bc665d88eb3de76693df5367e2c7362fd74e7584321616e560980219b64d19"
+  },
+  "src/virtual_standard_cpet/run_independent_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_independent_suite.py",
+    "sha256": "77412c5563d848b1d29fac0b003e881106b157184877010b8a07471e3d62a4f0"
+  },
+  "src/virtual_standard_cpet/fixed_evaluation_acceptance.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/fixed_evaluation_acceptance.py",
+    "sha256": "da651d899505ca2abba4aaa1c205c6ab6fa9285d5b4269408a01b0d165d6fc57"
+  },
+  "src/virtual_standard_cpet/run_component_ablation_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_component_ablation_suite.py",
+    "sha256": "fc1cf367dc197c1331501ae51e11cceb2feab4d72efd7a8f239d07e691307a02"
+  },
+  "src/virtual_standard_cpet/preflight_nine_paper.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/preflight_nine_paper.py",
+    "sha256": "ce37b0f5ffa088bc8e259d282d6e95f77ff69c99d91779f530a13c8e602f907b"
+  },
+  "src/virtual_standard_cpet/audit_data.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/audit_data.py",
+    "sha256": "885c97c30ea8610ef746b7007b22cf06fb2f69a9b066abcb73baedf7c70222b4"
+  },
+  "src/virtual_standard_cpet/run_temporal_baseline_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_temporal_baseline_suite.py",
+    "sha256": "e14f5614bb4384d816342db994f31d147b36e3ea4b2b7f57953fe47c7e3d55be"
+  },
+  "src/virtual_standard_cpet/fixed_selection.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/fixed_selection.py",
+    "sha256": "e15a7e7f2e9957f42558dc35f6479312c109ac1c5ec7ea45929f0ce66d77f6c1"
+  },
+  "src/virtual_standard_cpet/uot.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/uot.py",
+    "sha256": "eed79bec24293f463b2a564672ff8c1d4dd6d34a72a6769629bdeb75e9f2de8e"
+  },
+  "src/virtual_standard_cpet/fixed_baselines.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/fixed_baselines.py",
+    "sha256": "673cdec13eca2658f335ea66828174f5bd46a3c96a03dc0dbf095e73f8592c58"
+  },
+  "src/virtual_standard_cpet/run_channel_quick_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_channel_quick_suite.py",
+    "sha256": "c17ae1759ec50b7a05444412f5651218765680bf8290d1634befa3d6df299717"
+  },
+  "src/virtual_standard_cpet/run_fullcurve_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_fullcurve_suite.py",
+    "sha256": "c454c9483482a4ec25693a00b5a2f8a07f6ca4873ac621ea4a71fa369a7b7112"
+  },
+  "src/virtual_standard_cpet/run_paper_v5_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_paper_v5_suite.py",
+    "sha256": "6753b6a3abf3837ac7c0e1b9976ffeeae65c9ea8d6c2178502cc76152a970efd"
+  },
+  "src/virtual_standard_cpet/check_nine_external.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/check_nine_external.py",
+    "sha256": "4a74c04cf282ef1a0c54ad40a619369cbee09597ef24020b0f54c0e98cd8ee65"
+  },
+  "src/virtual_standard_cpet/data.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/data.py",
+    "sha256": "460ac647f3ee7f4bf09a0834d58f796f2dc77da4e1b989672e45b4d8c88f41c5"
+  },
+  "src/virtual_standard_cpet/plot_virtual_device_effectiveness.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/plot_virtual_device_effectiveness.py",
+    "sha256": "5d4797b4337e0b7affc686e891606279b82aa4dd241306fcd1065cfe71860864"
+  },
+  "src/virtual_standard_cpet/numerical_audit.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/numerical_audit.py",
+    "sha256": "078e5ff77d4d7d643a7572d291d75d12198ed5f739fd29caf33a990a28cdfae9"
+  },
+  "src/virtual_standard_cpet/run_pending_temporal_seed.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/run_pending_temporal_seed.py",
+    "sha256": "c646cc970dee872497253a8d323352d01897bded047ae20ad7eb83ebb7dd548b"
+  },
+  "src/virtual_standard_cpet/fixed_evaluation.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/fixed_evaluation.py",
+    "sha256": "7435871f2af57cec45feb3c26a01afad013eeedbeaa71131648d4f6c80a4d5e1"
+  },
+  "src/virtual_standard_cpet/preflight_factorial.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_code_r10/virtual_standard_cpet/preflight_factorial.py",
+    "sha256": "6d7dfed25946af313816606c4646549c2756b29238f599142d284a70b06eb5d5"
+  },
+  "snapshots/training_original/prepare_nine_channel_paper.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/prepare_nine_channel_paper.py",
+    "sha256": "92ddba2896aa9da08dce4625bdcaae7e90f2eca4ca2c1accf6676c2b2a86a48e"
+  },
+  "snapshots/training_original/run_dynamic_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_dynamic_suite.py",
+    "sha256": "9b50a4d989c9e27c0ad83d551be0e07346b3eca4fcdd7e127c16b3d900096b1e"
+  },
+  "snapshots/training_original/model.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/model.py",
+    "sha256": "1b30e63ffb1c8a7407b4234a8e9072af22a7981cfd1c73ccfbd66c1e95fc2cc9"
+  },
+  "snapshots/training_original/preflight_dynamic.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/preflight_dynamic.py",
+    "sha256": "44e74eab231235b4b38b0362a26670753a6ececc0f73394c50dddb76cdc883bd"
+  },
+  "snapshots/training_original/fixed_training.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/fixed_training.py",
+    "sha256": "ecdf4d08960e3829048f9d74322abe43d3e3b826936791db1d42cbc9020b2203"
+  },
+  "snapshots/training_original/patent.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/patent.py",
+    "sha256": "3297f7a2bf99d698d22a3ff0023f0b3821552cf18698fca8b5ed87d366b113e7"
+  },
+  "snapshots/training_original/verify_temporal_baseline_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/verify_temporal_baseline_suite.py",
+    "sha256": "830682fbcd89a95e5e8aec1c4bea07df81d9c13dd2eed3a240aa41ecaa14d354"
+  },
+  "snapshots/training_original/train.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/train.py",
+    "sha256": "f2a7a92a66c84e088f8127d19fd7647fa3c011f12a1178d1a0c17d7ccea37168"
+  },
+  "snapshots/training_original/channels.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/channels.py",
+    "sha256": "6975a8150b3ec7c02804943e61ce6088d1623904f30e0afe702b728c8e044b04"
+  },
+  "snapshots/training_original/transport_replay.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/transport_replay.py",
+    "sha256": "454c3deca42a9336ceb4d50f122e6c56329c5ae09a388a658df0924dda610a7c"
+  },
+  "snapshots/training_original/independent_smoke.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/independent_smoke.py",
+    "sha256": "0006e8416fe9b0f12b8ad31de19eac6a722d908d262d0bb068042073d24ec833"
+  },
+  "snapshots/training_original/independent_evaluation.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/independent_evaluation.py",
+    "sha256": "05df02db7026e35d1f17a2a84b2da3781bd0b6f1024573921cc09369c0079b3b"
+  },
+  "snapshots/training_original/__init__.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/__init__.py",
+    "sha256": "246b93933fb09193a8c1d1ef660ed9eb37f3e0468860a397e2d1a12fb1f52e45"
+  },
+  "snapshots/training_original/fixed_acceptance.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/fixed_acceptance.py",
+    "sha256": "cf54bd13eff896cfa760bc42972a304725980b78e63472dea1d9b92f14447784"
+  },
+  "snapshots/training_original/summarize_factorial.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/summarize_factorial.py",
+    "sha256": "5224f46cc72f9b396bdff2abb3aa47f332c4d20cfacbee8d0443b8611c7568f4"
+  },
+  "snapshots/training_original/run_load_response_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_load_response_suite.py",
+    "sha256": "be476052139676b4693d37375760c0c55761117442fa6ceb6f34dffa27cb7484"
+  },
+  "snapshots/training_original/dynamic_transport.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/dynamic_transport.py",
+    "sha256": "1f2a7f7c4b9db590440d93ca05e7be58602fc8a301ae70fdc55e2898b32f7e01"
+  },
+  "snapshots/training_original/run_uot_anchor_ablation.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_uot_anchor_ablation.py",
+    "sha256": "34c1dbd12c3ff666fc9a4b4cc0a0d24ded8b3791343c365f102766694ee092d3"
+  },
+  "snapshots/training_original/observed_windows.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/observed_windows.py",
+    "sha256": "26da775df8dce2ff706b5b66ef85f2039fdb9e6e585e7c14cb4247f0621939af"
+  },
+  "snapshots/training_original/utils.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/utils.py",
+    "sha256": "f2a70f24c4c99a3614c316ade21b854c376ba23ec960d8528b4566f7366e7c06"
+  },
+  "snapshots/training_original/plot_curve_comparison.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/plot_curve_comparison.py",
+    "sha256": "23d1326f4486e704b7ce866873620575b5d16b51894276a9f1b1967ad6ea7f61"
+  },
+  "snapshots/training_original/losses.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/losses.py",
+    "sha256": "81e3ef39831088c39885181c126933488fad07fa3ca3292ff5102eb1c37748d3"
+  },
+  "snapshots/training_original/verify_run.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/verify_run.py",
+    "sha256": "6e8deea822e16c0daffea162b9ebe4c43952d76befddef090c7b1d6c4668dff9"
+  },
+  "snapshots/training_original/evaluate_internal_quick.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/evaluate_internal_quick.py",
+    "sha256": "174c55f3c6b1a8982d24ee21688d302482660348b22b3a27abe4602ed145e397"
+  },
+  "snapshots/training_original/summarize_stability.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/summarize_stability.py",
+    "sha256": "f757febad8e9edbd1b1b89f4d1c652ed359196542c9a62fe6bc5b18b73dc3037"
+  },
+  "snapshots/training_original/run_ode_ablation_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_ode_ablation_suite.py",
+    "sha256": "003b11f9f5d907a92040e6da94b4d7475bac8a5beb5d0394981cbbfdecd1d1ed"
+  },
+  "snapshots/training_original/evaluate_load_response_transitions.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/evaluate_load_response_transitions.py",
+    "sha256": "38f63f8c3d1ed48818c849e8140fa7bacc47ecba3ca7b501563a7f1336b2a573"
+  },
+  "snapshots/training_original/validate_ode_training.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/validate_ode_training.py",
+    "sha256": "9ef01e80cd2d19d9546431211c6dcc22c280e24bb03dd36a1cb5aab7884bc15c"
+  },
+  "snapshots/training_original/summarize_dynamic_core.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/summarize_dynamic_core.py",
+    "sha256": "c3f1ef7c28e8e31f08b251e2d0b533c1dbc23ee6a29fa8dc250c124bc573b055"
+  },
+  "snapshots/training_original/independent_generator.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/independent_generator.py",
+    "sha256": "66de06d93748af013fc7f4fed882e13a14695c7aafc59cdf36406f9ee51c5030"
+  },
+  "snapshots/training_original/summarize_dynamic.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/summarize_dynamic.py",
+    "sha256": "5e70a5137b721e0f3241091ee99399e63b1ab0a6a9f6316ee8e1ba7340b64d14"
+  },
+  "snapshots/training_original/fixed_study.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/fixed_study.py",
+    "sha256": "b04cf144c9a63b843982b93d8aabb79439476749b91f6f6604dfd2579d907c16"
+  },
+  "snapshots/training_original/objectives.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/objectives.py",
+    "sha256": "797addde1425c4c5e78a08444ee07451402c9e392440167eccdef52de63f14b4"
+  },
+  "snapshots/training_original/evaluate.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/evaluate.py",
+    "sha256": "bb4663c6558c9f4d4909a55c1d8420fccaeda21577248538ef7b4803f3a95d5f"
+  },
+  "snapshots/training_original/summarize_paper_factorial.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/summarize_paper_factorial.py",
+    "sha256": "95279dae88eb9cdad9296f328057adababa4499f87394635a724692f45a29219"
+  },
+  "snapshots/training_original/freeze_fixed_study.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/freeze_fixed_study.py",
+    "sha256": "73473da7f296c0b8b22aff8d8e29640bef875995b2d48df72674c549417e0e14"
+  },
+  "snapshots/training_original/patent_cli.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/patent_cli.py",
+    "sha256": "ec047e6ff73a5216c7203d1efed6cb4c48c841a3031b73e87cc802f9bebd24e5"
+  },
+  "snapshots/training_original/build_channel_extension.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/build_channel_extension.py",
+    "sha256": "3766756951d1b09a20e12763761c24397ec2b579c3d38d6b0ea03bb28337fb28"
+  },
+  "snapshots/training_original/evaluate_dynamic.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/evaluate_dynamic.py",
+    "sha256": "0565c23962fb9b6401bd066c058ded6a6f33a5dfb420ec9effa6b958f04496fb"
+  },
+  "snapshots/training_original/retest.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/retest.py",
+    "sha256": "748f59954f2b22a8f699be72d475536a71be25979d80ef76a2191eb631a6fdc0"
+  },
+  "snapshots/training_original/config.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/config.py",
+    "sha256": "e1bc665d88eb3de76693df5367e2c7362fd74e7584321616e560980219b64d19"
+  },
+  "snapshots/training_original/run_independent_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_independent_suite.py",
+    "sha256": "77412c5563d848b1d29fac0b003e881106b157184877010b8a07471e3d62a4f0"
+  },
+  "snapshots/training_original/run_component_ablation_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_component_ablation_suite.py",
+    "sha256": "fc1cf367dc197c1331501ae51e11cceb2feab4d72efd7a8f239d07e691307a02"
+  },
+  "snapshots/training_original/preflight_nine_paper.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/preflight_nine_paper.py",
+    "sha256": "ce37b0f5ffa088bc8e259d282d6e95f77ff69c99d91779f530a13c8e602f907b"
+  },
+  "snapshots/training_original/audit_data.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/audit_data.py",
+    "sha256": "885c97c30ea8610ef746b7007b22cf06fb2f69a9b066abcb73baedf7c70222b4"
+  },
+  "snapshots/training_original/run_temporal_baseline_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_temporal_baseline_suite.py",
+    "sha256": "e14f5614bb4384d816342db994f31d147b36e3ea4b2b7f57953fe47c7e3d55be"
+  },
+  "snapshots/training_original/fixed_selection.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/fixed_selection.py",
+    "sha256": "e15a7e7f2e9957f42558dc35f6479312c109ac1c5ec7ea45929f0ce66d77f6c1"
+  },
+  "snapshots/training_original/uot.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/uot.py",
+    "sha256": "eed79bec24293f463b2a564672ff8c1d4dd6d34a72a6769629bdeb75e9f2de8e"
+  },
+  "snapshots/training_original/run_channel_quick_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_channel_quick_suite.py",
+    "sha256": "c17ae1759ec50b7a05444412f5651218765680bf8290d1634befa3d6df299717"
+  },
+  "snapshots/training_original/run_fullcurve_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_fullcurve_suite.py",
+    "sha256": "5c23cd248ff49f9aa9f977a767ee25bcb5a310b531a4b04b098196c588f50aa9"
+  },
+  "snapshots/training_original/run_paper_v5_suite.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_paper_v5_suite.py",
+    "sha256": "6753b6a3abf3837ac7c0e1b9976ffeeae65c9ea8d6c2178502cc76152a970efd"
+  },
+  "snapshots/training_original/check_nine_external.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/check_nine_external.py",
+    "sha256": "4a74c04cf282ef1a0c54ad40a619369cbee09597ef24020b0f54c0e98cd8ee65"
+  },
+  "snapshots/training_original/data.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/data.py",
+    "sha256": "460ac647f3ee7f4bf09a0834d58f796f2dc77da4e1b989672e45b4d8c88f41c5"
+  },
+  "snapshots/training_original/plot_virtual_device_effectiveness.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/plot_virtual_device_effectiveness.py",
+    "sha256": "5d4797b4337e0b7affc686e891606279b82aa4dd241306fcd1065cfe71860864"
+  },
+  "snapshots/training_original/numerical_audit.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/numerical_audit.py",
+    "sha256": "078e5ff77d4d7d643a7572d291d75d12198ed5f739fd29caf33a990a28cdfae9"
+  },
+  "snapshots/training_original/run_pending_temporal_seed.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/run_pending_temporal_seed.py",
+    "sha256": "c646cc970dee872497253a8d323352d01897bded047ae20ad7eb83ebb7dd548b"
+  },
+  "snapshots/training_original/preflight_factorial.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/code/virtual_standard_cpet/preflight_factorial.py",
+    "sha256": "6d7dfed25946af313816606c4646549c2756b29238f599142d284a70b06eb5d5"
+  },
+  "snapshots/accepted_query_only_patch/train.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/query_only_checkpoint_code/virtual_standard_cpet/train.py",
+    "sha256": "0c47d7dad2e09f91910802a2e7271ebba41e911de8f8d0ef1e630e2ad215619a"
+  },
+  "tests/test_portable_workflow.py": {
+    "source": "papers/bspc_virtual_cpet/code/reproduction_runtime/test_portable_workflow.py",
+    "sha256": "2ec71822a4e5f1aab74675d7362665acaf7abfa8b72abc11f896f0ea86b43304"
+  },
+  "src/virtual_cpet_reproduction/__init__.py": {
+    "source": "papers/bspc_virtual_cpet/code/reproduction_runtime/__init__.py",
+    "sha256": "8ba227c5ea8e31296f48f0ee59380bdb1c89486aa941590f665724a2e25faca4"
+  },
+  "src/virtual_cpet_reproduction/__main__.py": {
+    "source": "papers/bspc_virtual_cpet/code/reproduction_runtime/__main__.py",
+    "sha256": "3919ac0846faaaa416151e982dd44168366b084b377a8f89e9d907e03777c39c"
+  },
+  "src/virtual_cpet_reproduction/workflow.py": {
+    "source": "papers/bspc_virtual_cpet/code/reproduction_runtime/workflow.py",
+    "sha256": "2c25f039c7211a7411cd42aa5a24661dea951d1547faeefa9ab6eee7c17e5256"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A0_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A0_direct_20260909.yaml",
+    "source_sha256": "60ec01ba3c7cbd76db4d20b08664b42cc4b03eaf526880ebfbfe80bc16910cdb",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A0_ode_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A0_ode_20260909.yaml",
+    "source_sha256": "56360b117f441175902c6c3bfc40affb3c33919f1eae80c126c80b2d29ca1bf9",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A1_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A1_direct_20260909.yaml",
+    "source_sha256": "c84a8a928f65f195adb29c972623aaa72837806e45a34c2f7a2809ce028d2feb",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A1_ode_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A1_ode_20260909.yaml",
+    "source_sha256": "ae18713be2d5818ae2ce1928fd0a6033bea04756bde6bab0f0b1f018614b6add",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A2_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A2_direct_20260909.yaml",
+    "source_sha256": "04dee4f67860c35b45f6e5ce118ae059a7416ad267e553af7e1603fe30b380f9",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A2_ode_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A2_ode_20260909.yaml",
+    "source_sha256": "17f0368426ff4da0f2372cf1d4fb8db7bacd3d35287b331eccc497daba5c89d0",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A3_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A3_direct_20260909.yaml",
+    "source_sha256": "ba661be87f199e9aa3f1fd16d97385b3bd2484e21bc6d6393ec768e768bca216",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A3_ode_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A3_ode_20260909.yaml",
+    "source_sha256": "4ef7c4718a33bc1ac84d4e9439379161ccf17ab8600113a51b2d8f05246782db",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A4_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A4_direct_20260909.yaml",
+    "source_sha256": "c850124029c83d8619d359c899f55b89554ccf9fb50def189786c38d9ace5d64",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A4_ode_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A4_ode_20260909.yaml",
+    "source_sha256": "8c65427d1ce04084f80a050276ae0e3dbd2e76716cf73216fe86d8325547b56d",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B0_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B0_direct_20260909.yaml",
+    "source_sha256": "35e5b7035b132b5a5ca625868e2c27663b570e94162c81d32691453bff14a3e9",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B1_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B1_direct_20260909.yaml",
+    "source_sha256": "03b13a71413d394fe6478cfb6b038f6183cac98c69ecc671282ab3eac9bbd7ec",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B2_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B2_direct_20260909.yaml",
+    "source_sha256": "eac767fdf63d499bff9528c733180542ed7335e258dc1b24d1542f4598a5c398",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B3_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B3_direct_20260909.yaml",
+    "source_sha256": "297829172df96a8d7a0b7a6ca8fa731278322e1a489ffe751a0777031df27443",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B4_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B4_direct_20260909.yaml",
+    "source_sha256": "24ca5f23c78da93d8530dd0abd50645217255aa709a06aec96f66686e1d598af",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B5_direct_20260909.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B5_direct_20260909.yaml",
+    "source_sha256": "164307c0c446cc006cf9994ee2627b07ec37a95a40ef52614682e1fc9baf92eb",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A0_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A0_direct_20260910.yaml",
+    "source_sha256": "0c314e5464c8eb0e2ed1e717332293a9a564439325b8022e63ea6df996c75c96",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A0_ode_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A0_ode_20260910.yaml",
+    "source_sha256": "efe5fa9fdfa25e3185bf3820e72649f9cec6fa3b1d75b85ba34dd62b6d0a4be7",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A1_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A1_direct_20260910.yaml",
+    "source_sha256": "f66963b4463f83f0addb4eeaa5e9fbc2a980f0ed1b83ec87ea350d53e736f04b",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A1_ode_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A1_ode_20260910.yaml",
+    "source_sha256": "557c7399a3ca8bad07c9dfb88341e3e033751f44cc4d07dcfb26cad62b8521de",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A2_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A2_direct_20260910.yaml",
+    "source_sha256": "221169c52991525cda7fefdc67da7ae0f864ee1be73bd6ccc166c4a318b6292b",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A2_ode_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A2_ode_20260910.yaml",
+    "source_sha256": "ff24a0ef8d2c0a3163a728ed6f3736b9d49aa6ec9facddcc576e0b324de7cf65",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A3_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A3_direct_20260910.yaml",
+    "source_sha256": "26dc8734e7ee22d94eaf8b89270d47ba883bf0abb3c49eca958edc72be8e98cb",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A3_ode_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A3_ode_20260910.yaml",
+    "source_sha256": "14a3adaf5d0d958d6532ac0cf2f08088c9e292714f6bbae898ddec6290fc00f8",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A4_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A4_direct_20260910.yaml",
+    "source_sha256": "b550477756110de0736b83a2d9c4e716a779e2f9c6159181497ac763237c7570",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A4_ode_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A4_ode_20260910.yaml",
+    "source_sha256": "95649f426b8fadeac80fe42dc9808edea10d8be0becf189d58e1d04ed3198620",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B0_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B0_direct_20260910.yaml",
+    "source_sha256": "bb08a06bc62fc8a2b7a79cd18ae10e24d73a1f753b32eb643bf72474d30c0495",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B1_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B1_direct_20260910.yaml",
+    "source_sha256": "2c744002a587080e7784f0ac122a8ba217d111af2eefa58cbd4076e2944d925f",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B2_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B2_direct_20260910.yaml",
+    "source_sha256": "02f467687ceb5036d3657c5662d6cb68518b5ae4c3f6186530f19812a713f6ae",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B3_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B3_direct_20260910.yaml",
+    "source_sha256": "7c9a354d4318c2e98bc3b199a200be0b395ed5e3790cd8ff916252d320ed73e4",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B4_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B4_direct_20260910.yaml",
+    "source_sha256": "15dca65318d0142f11fa898ac02eb710c16412257f4e672227bc9dd713cfc2c4",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B5_direct_20260910.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B5_direct_20260910.yaml",
+    "source_sha256": "a06d4f176351ae7566b44920ad17c65a9e67f8f0459f4247165f635b9d2bbcd7",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A0_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A0_direct_20260911.yaml",
+    "source_sha256": "3b59579fb6dc0bb61d4b5c6c4b66757f8472991fb17b09649f3d2e66665edbc4",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A0_ode_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A0_ode_20260911.yaml",
+    "source_sha256": "a1ad38f0777114f004ddce08ca37ed837aab2ca6e4d1d25147b4a5b265ae6b24",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A1_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A1_direct_20260911.yaml",
+    "source_sha256": "a38425d943c3a32bb095a91005dbc7c16889c20732ae4dda8a7fa8e742a7ee83",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A1_ode_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A1_ode_20260911.yaml",
+    "source_sha256": "0fc4e5e18c6ce7bd1102b68cdf0abaff14c25dceebc56e357f96ab81ea5aa50d",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A2_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A2_direct_20260911.yaml",
+    "source_sha256": "62d8cbfce84c20636ae8a9c48597d399c29d104c6824d7dc8e94749ff3591cc5",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A2_ode_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A2_ode_20260911.yaml",
+    "source_sha256": "1384108492c59483a231714476dffd85781f31ae6424d88065ea18bdab502e45",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A3_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A3_direct_20260911.yaml",
+    "source_sha256": "dbff209ddc7bd6be4cf45e63ecd9740f68966c5df773bd73c6237c8e73589f87",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A3_ode_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A3_ode_20260911.yaml",
+    "source_sha256": "3432939cd920b57a6c2ab2ff349b069e950ad9a49d0a8422c02fb037edac0859",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A4_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A4_direct_20260911.yaml",
+    "source_sha256": "58ad4af6e64380dd016509cc4c5180b8ee72415e62064606344f31f189392415",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/A4_ode_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/A4_ode_20260911.yaml",
+    "source_sha256": "05b1743c9e0891778ebde38f8c1fa74bae3094e61d8ea043a4d20cf233dd2956",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B0_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B0_direct_20260911.yaml",
+    "source_sha256": "a19c82a6325ba2175176db12228852366d14cf6fd9317bb810dac0a1ced60de5",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B1_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B1_direct_20260911.yaml",
+    "source_sha256": "c7d2774f3d070e7ad8cf90c543e300d09e39dec5da56d70b7c4a56da09cb3c4e",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B2_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B2_direct_20260911.yaml",
+    "source_sha256": "22c67077bd83aa8df9e8a2ad75d86ab43d71f3a83b80c647eefe3bd96356fa00",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B3_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B3_direct_20260911.yaml",
+    "source_sha256": "bbede7ade7027300f141bab55daec407f32cc368ac23c43b4c21513af8c6eeec",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B4_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B4_direct_20260911.yaml",
+    "source_sha256": "2ead2db80c4dd061d22a724d3fc557b23a663f88b1a8d1149a7b481138890476",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/configs/B5_direct_20260911.yaml": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/resolved_configs/B5_direct_20260911.yaml",
+    "source_sha256": "f642bf8ca3c16facb283f2f96c2a2544f686e856c041f985487fd60d7922af82",
+    "transformation": "replace private deployment paths only"
+  },
+  "src/virtual_cpet_reproduction/resources/normalization.json": {
+    "source": "experiments/fixed_protocol_v552_20261022/study/normalization.json",
+    "sha256": "478a1ea9e39d830bb5db8d3e9d56fe9f5be948ab133f7cbf2cb04469fb6d3af2"
+  },
+  "src/virtual_cpet_reproduction/resources/metrics/analyze_forward_preservation.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_metric_code_r1/analyze_forward_preservation.py",
+    "sha256": "672b4fb19e6d5119d5c2f0be37d6d065d657338a716dadcd0550eb1cee266250"
+  },
+  "src/virtual_cpet_reproduction/resources/metrics/evaluate_generalization_extension.py": {
+    "source": "experiments/fixed_protocol_v552_20261022/evaluation_metric_code_r1/evaluate_generalization_extension.py",
+    "sha256": "c92d009eaad68a780a13ee8dbb0f150674a348502dd7f420dc2cd8422b465a87"
+  },
+  "upstream_preprocessing/signal_standard_adapter.py": {
+    "source": "upstream_worktree/signal_standard_adapter.py",
+    "sha256": "e55821ea785a98ad8051c74c954f6f9f710cfb6020b414b5b119611357ebf148"
+  },
+  "upstream_preprocessing/virtual_cpet_paper_cohort.py": {
+    "source": "upstream_worktree/virtual_cpet_paper_cohort.py",
+    "sha256": "d346adfb22bc9b8e282965158f02fbca0a5bace4399393e2f8f95022402ac19a"
+  },
+  "upstream_preprocessing/derivative_formula_recompute.py": {
+    "source": "upstream_worktree/derivative_formula_recompute.py",
+    "sha256": "0d32e960ebc526df6ae3bf22be37d48a98ffe0381d9e6b2f7992fc9a31feb1e7"
+  },
+  "aggregate/verify_aggregate_release.py": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/verify_aggregate_release.py",
+    "sha256": "ad1c64f39efec06df2b9f011eb68e88a2b35cd76768e5f8bab34a17606f8c31b"
+  },
+  "aggregate/README.md": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/README.md",
+    "sha256": "874fb0416fb778669d42775c2c34bff72c2894b3a28b678e4d7fa3d1a29c2ae7"
+  },
+  "aggregate/MANIFEST.json": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/MANIFEST.json",
+    "sha256": "a8df6e53d9aa5948cb9a21cd08743f0e49fea0e97b108b7b9e04f6cf12cf315e"
+  },
+  "aggregate/data/raw_metrics.csv": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/raw_metrics.csv",
+    "sha256": "ee32353f67292b28a02764388804d5dc341f21833a632edeeb7320e507fea556"
+  },
+  "aggregate/data/uot_scope.json": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/uot_scope.json",
+    "sha256": "c2b33ec2327512e358e344aa9e290a94b477728c406cb89b49ecafdec5973ff6"
+  },
+  "aggregate/data/uot_center_coverage.csv": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/uot_center_coverage.csv",
+    "sha256": "d63702adb06e1e8be3c56c02cae281024ae355dbe0a16e32054646e0ed5b3678"
+  },
+  "aggregate/data/uot_refreshes.csv": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/uot_refreshes.csv",
+    "sha256": "6ce7a901d1da1a8f2105c9f36129fdae552eae79073f3038dfcb060a8d313906"
+  },
+  "aggregate/data/headline_mmd_reproduction.csv": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/headline_mmd_reproduction.csv",
+    "sha256": "e64486f2c78643186214ad6a7e6c59104c24e5797507fbb969f70983a3f21dd1"
+  },
+  "aggregate/data/anchor_only.json": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/anchor_only.json",
+    "sha256": "72f9936fb3c7957aab693e64b7879ae2aee517b270b28ca2f6fb0f0cb9e3544f"
+  },
+  "aggregate/data/uot_summary.csv": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/uot_summary.csv",
+    "sha256": "0045e34afdb7b9d3d51f5f5d511a7c73209530c045c2b57872ff7eac8c4c4ed0"
+  },
+  "aggregate/data/summary.csv": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/data/summary.csv",
+    "sha256": "0a3abd0f3882ca417d44402e2d5e0b0ae378fe515c75909d062051d8c4b9f0a1"
+  },
+  "aggregate/tables/cost_components.tex": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/tables/cost_components.tex",
+    "sha256": "b758acb00b96873f6b1749134759d61521f1d310f14daa20b489c2c83a322bca"
+  },
+  "aggregate/tables/core_components.tex": {
+    "source": "papers/bspc_virtual_cpet/review/nature_humanizer_20261026/aggregate_release/tables/core_components.tex",
+    "sha256": "cf9d0d6d1bc2f4f10f7ba68c2b81ff0946a1219af3a63956a1f72f28e5928368"
+  },
+  "audit/replay_uot_diagnostics.py": {
+    "source": "papers/bspc_virtual_cpet/code/replay_uot_diagnostics.py",
+    "sha256": "8ac0cfe38a966bc0d22fba419bdbf4b6a47433d704d0d1c2f2f17787e571faf1"
+  },
+  "tests/test_uot_replay_diagnostics.py": {
+    "source": "papers/bspc_virtual_cpet/code/test_uot_replay_diagnostics.py",
+    "sha256": "4f09ad9c53b54ae9204e652ebca6a52518c62885ff71012e8c2d92f822619f14"
+  },
+  "audit/REPLAY_VALIDATION_POLICY.md": {
+    "source": "experiments/uot_replay_diagnostics_20261026/REPLAY_VALIDATION_POLICY.md",
+    "sha256": "4c035a88bebf6da419c3c193a7aa96cd96e1c24655dc2752ebf2df03ffd30f9e"
+  },
+  "audit/HISTORICAL_SELECTION_REPLAY_POLICY.md": {
+    "source": "experiments/uot_replay_diagnostics_20261026/HISTORICAL_SELECTION_REPLAY_POLICY.md",
+    "sha256": "40cb88b2768e3046ef13fca6d9408c949fdb3e797e565716726073e30968afee"
+  },
+  "environment-training-original.json": {
+    "source": "experiments/fixed_protocol_v552_20261022/EXECUTION_RUNTIME_PROVENANCE_r1.json",
+    "sha256": "1727a078a9dcd12d382cccfe5c42936555e1dbfaef8c4398600f0c9f8dbea48c"
+  },
+  "audit/uot_results/truncation_by_configuration.csv": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/truncation_by_configuration.csv",
+    "sha256": "bcee3831c5999424741e1bfa11ab85798e58f5fb2ef7e26496daa8b4afe2060d"
+  },
+  "audit/uot_results/truncation_by_refresh_and_center.csv": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/truncation_by_refresh_and_center.csv",
+    "sha256": "ba975ea453936e32beacb2aea86ce4409a0773c10242acbb49ea901eb23b026a"
+  },
+  "audit/uot_results/validation_by_refresh.csv": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/validation_by_refresh.csv",
+    "sha256": "3ba2839477a37d19d86f5e86387e4a396a118276a9437dc4c4f2066cc368c691"
+  },
+  "audit/uot_results/SUMMARY.json": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/SUMMARY.json",
+    "sha256": "966eb1d071eba12e67cbebb8f43fd0e2f7ec3cdc59b05b656f3ab111f9682ee2"
+  },
+  "audit/uot_results/README.md": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/README.md",
+    "sha256": "3b18b6e37263915cd5947ae48289a36761d667c75835ba976691fd99b57c8cce"
+  },
+  "audit/uot_results/MANIFEST.json": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/MANIFEST.json",
+    "sha256": "141621d3de30ec2f054856b0b8d424462b56a1e3cffbc3e72d7ee491d15da3ce"
+  },
+  "audit/uot_results/truncation_table.tex": {
+    "source": "papers/bspc_virtual_cpet/results/uot_replay_20261026/truncation_table.tex",
+    "sha256": "446e50f3a014282ec5a1e96e0bb90c400b83ce719f97e6a5ca3f177ec78db8f4"
+  },
+  "tests/test_fixed_runtime.py": {
+    "source": "tests/test_fixed_runtime.py",
+    "sha256": "5daa5b82703bcb2978830747a2c29ad06459bada2f0746c58347cba7bfd31410"
+  }
+}
