@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "virtual-cpet-reproduction"
-version = "0.1.0"
+version = "1.0.0"
 description = "Frozen native CPET training, inference and evaluation pipeline"
 requires-python = ">=3.11"
 dependencies = ["numpy>=2.2,<3", "scipy>=1.15,<2", "torch>=2.4,<2.13", "h5py>=3.12,<4", "PyYAML>=6,<7", "pandas>=2.2,<4"]
