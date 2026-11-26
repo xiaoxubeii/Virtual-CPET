@@ -2,7 +2,7 @@
   "title": "Virtual CPET: reproducibility code for cross-device and cross-protocol exercise test curve generation",
   "upload_type": "software",
   "version": "1.0.0",
-  "description": "Virtual CPET reproducibility code accompanying the CMPB manuscript A framework for generating cardiopulmonary exercise test curves across devices and exercise protocols using unpaired examinations. This version includes 48 frozen fit configurations, the Direct and ODE synthetic-data example, and scripts to verify aggregate results. Access to clinical data and fitted model weights is controlled separately.",
+  "description": "Training code and recommended Direct and ODE configurations for generating CPET curves from unpaired examinations.",
   "creators": [
     {
       "name": "Xu, Bei"

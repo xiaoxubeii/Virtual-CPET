@@ -9,8 +9,8 @@ import yaml
 
 @dataclass
 class DataConfig:
-    internal_h5: str = "artifacts/dataset/split/cpet_dataset_internal.h5"
-    external_h5: str = "artifacts/dataset/split/cpet_dataset_external.h5"
+    internal_h5: str = ""
+    external_h5: str = ""
     standard_device: str = "COSMED"
     time_grid_seconds: int = 10
     max_steps: int = 240

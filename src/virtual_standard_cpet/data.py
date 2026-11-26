@@ -173,8 +173,7 @@ def load_h5_split(
     max_records: int | None = None,
 ) -> CPETRecords:
     if cfg.patent_contract:
-        from .patent import load_patent_split
-        return load_patent_split(path, split, cfg, max_records)
+        raise ValueError("Use the preprocessed training HDF5 format.")
     path = Path(path)
     if not path.exists():
         raise FileNotFoundError(path)
@@ -590,43 +589,3 @@ def physiology_summaries(dataset: CPETTensorDataset, preserve_missing: bool = Fa
                              torch.isfinite(torch.from_numpy(dataset.records.static))], dim=1)
         summary = summary.masked_fill(~support, float("nan"))
     return summary.float()
-
-
-def make_standard_query(
-    records: CPETRecords,
-    stats: NormalizationStats,
-    indices: Iterable[int],
-    max_steps: int = 240,
-) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
-    idx = np.asarray(list(indices), dtype=np.int64)
-    if stats.preprocessing_version and stats.standard_query is None:
-        raise ValueError("Patent deployment requires a frozen training reference template")
-    if stats.standard_query is not None:
-        from .patent import validate_template
-        q = stats.standard_query
-        validate_template(q, stats)
-        if len(q["load_w"]) != max_steps:
-            raise ValueError("Query width differs from the frozen template")
-        load = np.broadcast_to(np.asarray(q["load_w"], dtype=np.float32)[None, :, None], (len(idx), max_steps, 1)).copy()
-        mask = np.broadcast_to(np.asarray(q["net_mask"], dtype=bool), (len(idx), max_steps)).copy()
-        phase = np.broadcast_to(np.asarray(q["phase"], dtype=np.int64), (len(idx), max_steps)).copy()
-        load = np.where(mask[:, :, None], (load - stats.load_mean) / stats.load_std, 0).astype(np.float32)
-        return torch.from_numpy(load), torch.from_numpy(phase), torch.from_numpy(mask)
-    n = len(idx)
-    load = np.zeros((n, max_steps, 1), dtype=np.float32)
-    phase = np.zeros((n, max_steps), dtype=np.int64)
-    mask = np.zeros((n, max_steps), dtype=bool)
-    # 180 s rest, 120 s warm-up, 600 s ramp, 300 s recovery at 10 s/grid.
-    rest, warmup, ramp, recovery = 18, 12, 60, 30
-    total = rest + warmup + ramp + recovery
-    for out_i, record_i in enumerate(idx):
-        peak = float(np.max(records.load[record_i, :, 0][records.seq_mask[record_i]]))
-        w_ref = min(0.8 * peak, stats.target_load_p95)
-        load[out_i, rest : rest + warmup, 0] = 10.0
-        load[out_i, rest + warmup : rest + warmup + ramp, 0] = np.linspace(10.0, w_ref, ramp)
-        phase[out_i, rest : rest + warmup + ramp] = 1
-        phase[out_i, rest + warmup + ramp : total] = 2
-        mask[out_i, :total] = True
-    load = (load - stats.load_mean) / stats.load_std
-    load = np.where(mask[:, :, None], load, 0.0).astype(np.float32)
-    return torch.from_numpy(load), torch.from_numpy(phase), torch.from_numpy(mask)

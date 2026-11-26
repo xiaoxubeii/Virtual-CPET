@@ -55,7 +55,7 @@ def ode_reconstruction(
     query["static"] = source["static"]
     query["y_mask"] = target["y_mask"] & target["seq_mask"][:, :, None]
     if stats.preprocessing_version:
-        from .patent import generator_condition
+        from .conditioning import generator_condition
         query = generator_condition(source, query)
     if model.cfg.source_anchor:
         query["anchor"] = fixed_forward_anchor if fixed_forward_anchor is not None else model.source_anchor(source, target)

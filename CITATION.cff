@@ -4,7 +4,6 @@ type: software
 title: 'Virtual CPET: reproducibility code for cross-device and cross-protocol exercise test curve generation'
 version: 1.0.0
 date-released: 2026-11-26
-doi: 10.5281/zenodo.24563690
 authors:
   - family-names: Xu
     given-names: Bei

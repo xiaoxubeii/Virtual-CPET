@@ -3,24 +3,14 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "virtual-cpet-reproduction"
+name = "virtual-cpet-training"
 version = "1.0.0"
-description = "Frozen native CPET training, inference and evaluation pipeline"
+description = "Virtual CPET training for Direct and ODE generators"
 requires-python = ">=3.11"
-dependencies = ["numpy>=2.2,<3", "scipy>=1.15,<2", "torch>=2.4,<2.13", "h5py>=3.12,<4", "PyYAML>=6,<7", "pandas>=2.2,<4"]
-
-[project.optional-dependencies]
-test = ["pytest>=8,<10"]
-plots = ["matplotlib>=3.9,<4", "pandas>=2.2,<4"]
+dependencies = ["numpy>=2.2,<3", "scipy>=1.15,<2", "torch>=2.4,<2.13", "h5py>=3.12,<4", "PyYAML>=6,<7"]
 
 [project.scripts]
-cpet-reproduce = "virtual_cpet_reproduction.workflow:main"
+cpet-train = "virtual_standard_cpet.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
-[tool.setuptools.package-data]
-virtual_cpet_reproduction = ["resources/*.json", "resources/configs/*.yaml", "resources/metrics/*.py"]
-
-[tool.pytest.ini_options]
-pythonpath = ["audit"]

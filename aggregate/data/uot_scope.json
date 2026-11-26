@@ -1,8 +1,0 @@
-{
-  "refreshes": 289,
-  "configurations": 12,
-  "cap_reached": 0,
-  "missing": "Dense-to-top16 retained-mass fractions were not saved and cannot be reconstructed from normalized sparse probabilities.",
-  "stopping": "Stopped before the 200-iteration cap implies the five-update tolerance rule was met. At-cap status alone does not establish convergence or failure.",
-  "replay": "A2 query-only and A3 uniform replay inherit A0 support; they have no independent dynamic solver histories."
-}

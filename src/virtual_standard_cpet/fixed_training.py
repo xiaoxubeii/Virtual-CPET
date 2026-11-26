@@ -62,8 +62,7 @@ def run_fixed_fit(cfg: ExperimentConfig, training: CPETTensorDataset, validation
                   run_directory, *, device=None) -> dict:
     """Dataset/batch -> full training and checkpoint-selection public seam.
 
-This interface also supports small worked-data regression tests. Production CLI
-additionally requires a frozen study lock and verified real input bindings.
+The validation cache is prepared from the supplied validation split.
 """
     from .train import _pretrain_epoch, _self_flow_epoch, _joint_epoch, _build_plan
     if not cfg.training.fixed_selection_dir or not cfg.training.numerical_audit_only or cfg.training.lambda_physics:
@@ -181,33 +180,3 @@ additionally requires a frozen study lock and verified real input bindings.
             "query_only":cfg.model.query_only,"evaluation_complete":False}
     atomic_json(root/"TRAINING_COMPLETE.json",report)
     return report
-
-
-def train_fixed_protocol(cfg,config_path,run_id):
-    """Production entrypoint, available only for a content-bound frozen study."""
-    config=Path(config_path).resolve();study=config.parent.parent
-    lock_path=study/"STUDY_LOCK.json"
-    if not lock_path.exists():raise ValueError("Study is not frozen; no fixed-protocol production fit is allowed")
-    lock=json.loads(lock_path.read_text())
-    for relative,checksum in lock["files"].items():
-        if file_sha256(study/relative)!=checksum:
-            raise ValueError(f"Frozen study artifact changed: {relative}")
-    plan=json.loads((study/"PREPARED_MATRIX.json").read_text())
-    task=next((t for t in plan["tasks"] if t["id"]==run_id),None)
-    if task is None or str(config)!=task["config"] or file_sha256(config)!=task["config_sha256"]:
-        raise ValueError("Run/config is not in the frozen study")
-    for item in plan["data"].values():
-        if file_sha256(item["path"])!=item["sha256"]:raise ValueError("Frozen HDF5 changed")
-    for dependency in task["dependencies"]:
-        accepted=study/"runs"/dependency/"TRAINING_ACCEPTED.json"
-        if not accepted.exists():raise ValueError(f"A0 dependency not accepted: {dependency}")
-        for relative,checksum in json.loads(accepted.read_text())["files"].items():
-            if file_sha256(accepted.parent/relative)!=checksum:
-                raise ValueError(f"A0 dependency evidence changed: {dependency}/{relative}")
-    training,validation,_,_=load_study_splits(cfg.data)
-    stats=compute_normalization(training,cfg.data.standard_device)
-    if stats.__dict__!=json.loads((study/"normalization.json").read_text()):
-        raise ValueError("Train-only normalization no longer matches study")
-    run=study/"runs"/run_id
-    run_fixed_fit(cfg,CPETTensorDataset(training,stats),CPETTensorDataset(validation,stats),run)
-    return run
